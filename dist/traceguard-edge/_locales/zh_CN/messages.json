@@ -1,0 +1,8 @@
+{
+  "appName": {
+    "message": "TraceGuard 历史隐私清理器"
+  },
+  "appDesc": {
+    "message": "基于本地匹配与 AI 审查，预览并选择性清理浏览器敏感历史记录，保护您的隐私。"
+  }
+}

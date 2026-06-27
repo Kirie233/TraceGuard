@@ -1,0 +1,8 @@
+{
+  "appName": {
+    "message": "TraceGuard"
+  },
+  "appDesc": {
+    "message": "Preview and selectively clean sensitive browser history with local-first matching and optional AI review."
+  }
+}

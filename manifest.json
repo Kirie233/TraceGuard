@@ -1,7 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "TraceGuard",
-  "description": "Preview and selectively clean sensitive browser history with local-first matching and optional AI review.",
+  "name": "__MSG_appName__",
+  "description": "__MSG_appDesc__",
+  "default_locale": "en",
   "version": "0.1.0",
   "permissions": [
     "history",
