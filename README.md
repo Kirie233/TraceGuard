@@ -1,5 +1,9 @@
 # TraceGuard
 
+<p align="left">
+  <b>English</b> | <a href="README.zh-CN.md"><b>简体中文</b></a>
+</p>
+
 A Chrome Manifest V3 extension for previewing and selectively cleaning sensitive browser history with local-first matching and optional user-provided AI review.
 
 ## Load In Chrome
